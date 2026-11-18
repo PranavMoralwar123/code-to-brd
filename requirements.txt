@@ -1,0 +1,7 @@
+# The analysis scripts need only the Python standard library (Python 3.9+).
+# PDF output (scripts/render_pdf.py):
+markdown-it-py>=3.0
+# Optional: nicer PDFs with page numbers. Without it, render_pdf.py prints with the Edge/Chrome command line.
+# playwright>=1.40
+# Tests (python -m pytest scripts/tests -q):
+# pytest>=7
